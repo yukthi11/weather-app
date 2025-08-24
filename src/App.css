@@ -1,38 +1,93 @@
 .App {
-  text-align: center;
+  min-height: 100vh;
+  font-family: 'Roboto', 'Segoe UI', 'Arial', sans-serif;
+  transition: background-color 0.5s ease;
+ display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  color: #fff;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+
+
+
+.weather-image-container {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.content-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  overflow-y: auto;
 }
 
 .App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+  /* padding: 15px 0; */
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.App-header h1 {
+  margin: 0;
+  font-size: 28px;
+  color: #333;
+}
+
+.search-section {
+  margin-bottom: 20px;
+}
+
+.weather-section {
+  flex: 1;
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.loading {
+  text-align: center;
+  margin: 20px 0;
+  font-size: 16px;
+  color: #666;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+.error {
+  margin: 20px 0;
+  padding: 10px;
+  background-color: #ffebee;
+  color: #c62828;
+  border-radius: 4px;
+  border: 1px solid #ef9a9a;
+}
+
+/* Media query for mobile devices */
+@media (max-width: 768px) {
+  .app-container {
+    flex-direction: column;
   }
-  to {
-    transform: rotate(360deg);
+  
+  .weather-image-container {
+    height: 30vh;
+  }
+  
+  .content-container {
+    padding: 15px;
   }
 }
+
+.overlay {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  box-sizing: border-box;
+  backdrop-filter: blur(2px);
+  transition: background-color 0.5s ease;
+}
+
+

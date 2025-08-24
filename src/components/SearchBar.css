@@ -1,0 +1,36 @@
+.search-container {
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+form {
+  display: flex;
+  width: 100%;
+}
+
+.search-input {
+  font-family: 'Roboto', 'Segoe UI', 'Arial', sans-serif;
+  flex: 1;
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 4px 0 0 4px;
+  font-size: 16px;
+  box-shadow: none;
+  outline: none;
+}
+
+.search-button {
+  padding: 12px 20px;
+  background-color: #2196f3;
+  color: white;
+  border: none;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s;
+  font-family: 'Roboto', 'Segoe UI', 'Arial', sans-serif;
+}
+
+.search-button:hover {
+  background-color: #0b7dda;
+}
